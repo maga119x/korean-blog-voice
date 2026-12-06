@@ -1,0 +1,12 @@
+{
+  "name": "korean-blog-voice",
+  "owner": { "name": "maga119x" },
+  "plugins": [
+    {
+      "name": "korean-blog-voice",
+      "source": "./",
+      "description": "한국어 블로그 글을 사람 블로거 말투로 쓰고 고치는 스킬과 말투 점검 스크립트",
+      "version": "0.1.0"
+    }
+  ]
+}

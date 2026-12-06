@@ -1,0 +1,4 @@
+interface:
+  display_name: "한국어 블로그 말투"
+  short_description: "네이버 블로그 사람 글 948편 기준선으로 블로그 초안의 AI 말투를 점검하고 고치는 말투 스킬"
+  default_prompt: "$korean-blog-voice로 이 블로그 초안의 말투를 점검하고 사람 블로거처럼 자연스럽게 고쳐줘."
