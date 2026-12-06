@@ -1,6 +1,7 @@
 {
   "name": "korean-blog-voice",
   "owner": { "name": "maga119x" },
+  "description": "한국어 블로그 말투 스킬 korean-blog-voice 배포용 마켓플레이스",
   "plugins": [
     {
       "name": "korean-blog-voice",
