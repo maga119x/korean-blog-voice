@@ -1,6 +1,6 @@
 {
   "name": "korean-blog-voice",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "한국어 블로그 글을 사람 블로거 말투로 쓰고 고치는 스킬. 네이버 블로그 사람 글 948편과 AI 글 190편을 비교한 수치 기준과 점검 스크립트 포함.",
   "author": { "name": "maga119x" },
   "homepage": "https://github.com/maga119x/korean-blog-voice",
